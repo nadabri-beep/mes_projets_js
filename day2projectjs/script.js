@@ -1,0 +1,15 @@
+let firstname = "nada ";
+let lastname = "braiber";
+const pi = 3.14;
+var radius = 2;
+let favoriteSuperhero = "wonderwomen";
+let favoriteQuote = "if you beleive in yourself , anything is possible.";
+let fullname = firstname +" "+ lastname;
+let area = pi * radius ** 2;
+let perimeter = 2*pi*radius;
+let motivation = " A wise women named :" + favoriteSuperhero + " once said: " + favoriteQuote;
+console.log("my full name is :" + fullname);
+console.log("the area of this circle is : " + area);
+console.log(perimeter);
+console.log(motivation);
+console.log("Hello, " + firstname + lastname + "!");
