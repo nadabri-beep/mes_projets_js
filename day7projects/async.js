@@ -1,4 +1,4 @@
-/*async function fetchUserData(){
+async function fetchUserData(){
     try{
         const response = await fetch('https://dummyjson.com/users');
     if(!response.ok){
@@ -11,14 +11,9 @@
 }
 }
 
-function walkDog(){
-    let dog=true;
-    return new Promise((resolve,reject)=>{
-        dog?resolve("dog can walk"):reject("dog cannot walk");
-    })
-}
 
-function cleanKitchen(){
+
+/*function cleanKitchen(){
     let kitchen=true;
     return new Promise((resolve,reject)=>{
         kitchen?resolve("kitchen is cleaned"):reject("kitchen is not claeaned");
@@ -36,7 +31,7 @@ function dohomework(){
 walkDog().then(resolved=>{
     console.log(resolved)
     return cleanKitchen();
-})*/
+})
 
 console.log("something 1")
 
@@ -49,4 +44,4 @@ const myPromise =new Promise((resolve,reject)=>{
 myPromise.then((on)=>console.log(on))
 .catch((off)=>console.log(off))
 
-console.log("something 2")
+console.log("something 2")*/
